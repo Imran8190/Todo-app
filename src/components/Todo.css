@@ -1,0 +1,217 @@
+* {
+  box-sizing: border-box;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+/* ================= PAGE ================= */
+.page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0f2fe, #bae6fd);
+  background-image: url("../assets/lavender.avif");
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* ================= TODO BOX ================= */
+.todo-box {
+  width: 440px;
+  max-height: 90vh;
+  background: #cfcdd2;
+  border-radius: 20px;
+  padding: 26px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+}
+
+h1 {
+  margin-top: 0;
+  text-align: center;
+}
+
+/* ================= PROGRESS ================= */
+.progress {
+  height: 8px;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+
+.progress div {
+  height: 100%;
+  background: #4f46e5;
+  transition: width 0.3s ease;
+}
+
+/* ================= SEARCH ================= */
+.search {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+/* ================= INPUT ================= */
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.input-row button {
+  width: 46px;
+  border-radius: 10px;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* ================= FILTERS ================= */
+.filters {
+  display: flex;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.filters button {
+  flex: 1;
+  padding: 8px;
+  border-radius: 10px;
+  border: none;
+  background: #e5e7eb;
+  cursor: pointer;
+}
+
+.filters .active {
+  background: #4f46e5;
+  color: white;
+}
+
+/* ================= TASK LIST ================= */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  overflow-y: auto;
+  max-height: 260px;
+}
+
+.task-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  background: #f1f5f9;
+  border-radius: 14px;
+  margin-bottom: 10px;
+}
+
+.task-list li.done span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.task-list span {
+  flex: 1;
+}
+
+/* ================= EDIT INPUT ================= */
+.edit {
+  flex: 1;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+}
+
+/* ================= ICON BUTTONS ================= */
+.edit-btn,
+.del-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* ================= CLEAR ALL ================= */
+.clear-all {
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  background: #ef4444;
+  color: white;
+  cursor: pointer;
+}
+
+/* ================= EMPTY ================= */
+.empty {
+  text-align: center;
+  margin-top: 20px;
+  color: gray;
+}
+
+/* ================================================= */
+/* ========== REACT-TOASTIFY STYLE TOAST ============ */
+/* ================================================= */
+
+.toast-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+
+  min-width: 240px;
+  padding: 14px 18px;
+  border-radius: 10px;
+
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  z-index: 9999;
+
+  animation: toastIn 0.4s ease, toastOut 0.4s ease forwards;
+  animation-delay: 0s, 1.6s;
+}
+
+/* Toast types */
+.toast-container.success {
+  background: #5d6861;
+}
+
+.toast-container.error {
+  background: #ef4444;
+}
+
+.toast-container.info {
+  background: #3b82f6;
+}
+
+/* Animations */
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes toastOut {
+  to {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
